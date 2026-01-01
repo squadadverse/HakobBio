@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хакоб | Bio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #050505;
+            --card-bg: rgba(20, 20, 20, 0.6);
+            --accent-color: #a855f7; /* Фиолетовый неон */
+            --text-color: #ffffff;
+            --secondary-text: #a1a1aa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'JetBrains Mono', monospace;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #000000 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* Анимация заднего фона */
+        .background-blur {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--accent-color);
+            filter: blur(150px);
+            opacity: 0.4;
+            animation: pulse 6s infinite alternate;
+            z-index: -1;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.3; }
+            100% { transform: scale(1.2); opacity: 0.5; }
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 40px;
+            width: 90%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(168, 85, 247, 0.3);
+        }
+
+        .avatar-placeholder {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(45deg, #333, #111);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--accent-color);
+            font-size: 40px;
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.2);
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .squad-badge {
+            display: inline-block;
+            background: rgba(168, 85, 247, 0.1);
+            color: var(--accent-color);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(168, 85, 247, 0.2);
+        }
+
+        /* Стиль для нового описания */
+        .bio-description {
+            font-size: 14px;
+            color: #d4d4d8;
+            margin-bottom: 25px;
+            line-height: 1.5;
+            padding: 0 10px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 15px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-color);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .link-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--accent-color);
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.2);
+            transform: translateX(2px);
+        }
+
+        .link-item i {
+            font-size: 20px;
+            width: 30px;
+            text-align: center;
+            margin-right: 15px;
+            color: var(--secondary-text);
+            transition: color 0.3s;
+        }
+
+        .link-item:hover i {
+            color: var(--accent-color);
+        }
+
+        .link-text {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .link-subtext {
+            font-size: 11px;
+            color: var(--secondary-text);
+            display: block;
+            margin-top: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="background-blur"></div>
+
+    <div class="card">
+        <div class="avatar-placeholder">
+            <i class="fa-solid fa-user-secret"></i>
+        </div>
+
+        <h1>Хакоб</h1>
+        
+        <div class="squad-badge">
+            <i class="fa-solid fa-shield-halved"></i> DarkSide
+        </div>
+
+        <p class="bio-description">
+            Крутой человек, позитивный, жизнерадостный. Является Джеффри Эпштейном, который держит детей в подвале. Любовник Егора, филантроп и миллиардер.
+        </p>
+
+        <div class="links">
+            <a href="https://t.me/o0o777o0o" target="_blank" class="link-item">
+                <i class="fa-brands fa-telegram"></i>
+                <div>
+                    <span class="link-text">Написать в Telegram</span>
+                    <span class="link-subtext">@o0o777o0o</span>
+                </div>
+            </a>
+
+            <a href="https://www.google.com/maps/place/Estate+Bovoni,+St+Thomas+00802,+USVI" target="_blank" class="link-item">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <div>
+                    <span class="link-text">Локация</span>
+                    <span class="link-subtext">Estate Bovoni, USVI</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
